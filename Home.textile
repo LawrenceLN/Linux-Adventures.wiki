@@ -61,3 +61,5 @@ Como você deve imaginar, eu perdi algum conteúdo e tive que formatar todo o me
 Para minha felicidade, como gravo imagens e downloads de maneira geral na nuvem, tinha pouca coisa lá e não era nada importante.
 
 Se você tem muitos arquivos e passar por isso sugiro usar o modo de recuperação e tentar salvar de alguma forma, como eu ainda não passei por isso, vamos deixar para um próximo Linux-Adventures. 
+
+Link importante: https://www.webmundi.com/sistema-operacional/curso-de-linux-basico/como-excluir-e-alterar-contas-de-usuario-no-linux/#:~:text=O%20comando%20usado%20para%20excluir,do%20mundo%20Linux%20%2C%20%C3%A9%20userdel%20.
