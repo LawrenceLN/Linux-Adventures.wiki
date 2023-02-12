@@ -1,0 +1,63 @@
+ ## **Bem-Vindo Linux-Adventures wiki!**
+
+## Aventura nº1 ##
+
+No sábado, dia 11/02/23, eu estava jogando por volta de 23h e meu PC começo a ficar lento.
+
+O que eu pensei?
+
+_sudo apt-get update&&upgrade_
+
+Atualizei a máquina e rodou liso novamente. Desliguei o PC, fui dormir e tudo bem!
+
+Ao acordar no dia seguinte, liguei o PC e fui fazer meu café da manhã. Quando o café estava esquentando, coloquei meu login.
+Para minha surpresa, deu para eu logar de novo.
+
+Após ter feito isso 10 vezes e meu café quase queimar no fogão, percebi que tinha algum problema.(gênio)
+
+Fui direto para o Google para descobrir como sair da tela de login infinito. 
+
+Eis que tem o blog do Diolinux, muito querido pela comunidade Linux, explicando com fazer para sair da tela.
+Abaixo segue a explicação.
+
+ "A solução
+
+_Depois de muito pesquisar descobri que o problema poderia estar em um arquivo de configuração chamado Xauthority, solucionei o problema desta forma:_
+
+_Na tela de login você deve pressionar a combinação de teclas “Ctrl+Alt+F1” para entrar em modo texto, em modo texto faça o seu login normalmente digitando o seu nome de usuário e senha, até ali não deve haver nenhum problema._
+
+_Agora rode os comandos:_
+
+_rm ~/.Xauthority_
+_sudo killall Xorg_
+_sudo service lightdm restart_
+_Com estes comandos a tela de login deve aparecer novamente, se você desejar voltar manualmente para ela aperta a combinação de teclas “Ctrl+Alt+F7” ou digite o comando “sudo reboot” para reiniciar o computador."_
+
+Segui o Passo-a-passo como bom aluno e NADA!
+
+Apareceu a mensagem de que o Xauthority não estava instalado. Continuei na busca de solução até me irritar profundamente, jogar tudo para cima e decidir limpar a casa e fazer a casa.
+
+No mesmo dia meu amigo me mandou o link da Comunidade Ubuntu (já que eu uso o Lubuntu), dei uma lida e falou quase a mesma coisa.
+
+O link da Comunidade: https://askubuntu.com/questions/1438516/autostart-x-server-in-lubuntu-login-loop
+
+Ao todo fui em vários tutoriais e vídeos terríveis de pessoas explicando a mesma coisa, exceto uma que eu já não sei mais onde peguei o link. 
+Ela mencionou que deveria acessar o modo de emergência do Linux, usar o terminal por lá e adicionar um novo usuário. Isso funcionou para ela e funcionou para mim.
+
+Entrei no terminal do modo recovery e digitei: adduser lawrence2
+
+Entrei na nova conta e para minha surpresa não teve o bug do login, fui para o terminal do usuário 2 e me dei conta que esqueci de dar a permissão de superusuário.
+
+Isso dificulta um pouco as coias.
+
+Voltei no usuário 1, concedi permissão ao usuário 2 com o comando: _usermod -aG sudo nomedousuario2_
+
+Com isso consegui ter permissões de sudo e finalmente deletei a conta do usuário 1 que estava com problemas.
+
+## IMPORTANTE:
+
+Como você deve imaginar, eu perdi algum conteúdo e tive que formatar todo o meu sistema para ficar igual ao que era antes.
+
+Para minha felicidade, como gravo imagens e downloads de maneira geral na nuvem, tinha pouca coisa lá e não era nada importante.
+
+Se você tem muitos arquivos e passar por isso sugiro usar o modo de recuperação e tentar salvar de alguma forma, como eu ainda não passei por isso, vamos deixar para um próximo Linux-Adventures. 
